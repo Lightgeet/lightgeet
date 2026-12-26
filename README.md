@@ -15,9 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### Best way to learn is to build
-### If i have a idea ... its going to get ship 
-
+#### Best way to learn is to build .. If i have a idea .. its going to get ship 
 **Languages** — Python · JavaScript  
 **Development** — MERN Stack · REST APIs  
 **Intelligence** — Machine Learning · Deep Learning · Neural Networks  
