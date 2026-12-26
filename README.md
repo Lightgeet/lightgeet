@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Best way to learn is to build
+If i have a idea ... its going to get ship 
+
+Tech Stack - 
+**Languages** — Python · JavaScript  
+**Development** — MERN Stack · REST APIs  
+**Intelligence** — Machine Learning · Deep Learning · Neural Networks  
+
